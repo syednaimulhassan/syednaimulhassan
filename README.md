@@ -45,4 +45,5 @@ I engineer low-latency **WebRTC Video Calling & Real-Time Communication** platfo
 
 - **Company**: [NSM Limited](https://nsmlimited.com)
 - **Location**: Bangladesh
+- **LinkedIn**: [Syed Naim Ul Hassan](https://www.linkedin.com/in/syed-naim-ul-hassan-0a5375117)
 - **GitHub**: [@syednaimulhassan](https://github.com/syednaimulhassan)
